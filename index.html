@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie Discovery App</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="header">
+    <h1>🎬 Movie Discovery App</h1>
+    <label class="switch">
+      <input type="checkbox" id="themeToggle">
+      <span class="slider"></span>
+    </label>
+  </header>
+s
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Bộ lọc</h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Tìm phim..."
+      />
+
+      <div id="genreFilters"></div>
+
+      <hr>
+      <a href="https://docs.google.com/document/d/13gbugqP-dOpfJQBGe0PjcbQ6WjXzuCIM/edit?usp=sharing&ouid=105479262826347219291&rtpof=true&sd=true" target="_blank">
+        🔗 Bài tập 30 trước đó
+      </a>
+    </aside>
+
+    <!-- Main -->
+    <main id="movieList" class="movie-list"></main>
+  </div>
+
+  <!-- Modal -->
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
